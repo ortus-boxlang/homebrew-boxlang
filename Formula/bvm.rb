@@ -1,9 +1,9 @@
 class Bvm < Formula
   desc "BoxLang Version Manager - install and manage multiple BoxLang versions"
   homepage "https://boxlang.io"
-  url "https://github.com/ortus-boxlang/boxlang-quick-installer/archive/refs/tags/v1.33.0.tar.gz"
-  sha256 "c1df764c06455df212bdac6d0a0e115915db31372dd22fac598cc336ce0925a5"
-  version "1.33.0"
+  url "https://github.com/ortus-boxlang/boxlang-quick-installer/archive/refs/tags/v1.41.0.tar.gz"
+  sha256 "9d6dc8b084210c333bea6ff8aefb0ff52e5b24edf9bdac9b679ba4d5ecc154a5"
+  version "1.41.0"
   license "Apache-2.0"
 
   depends_on "curl"
