@@ -1,9 +1,9 @@
 class Boxlang < Formula
   desc "BoxLang - A next-generation multi-runtime dynamic language for the JVM"
   homepage "https://boxlang.io"
-  url "https://github.com/ortus-boxlang/boxlang-quick-installer/archive/refs/tags/v1.41.0.tar.gz"
-  sha256 "9d6dc8b084210c333bea6ff8aefb0ff52e5b24edf9bdac9b679ba4d5ecc154a5"
-  version "1.41.0"
+  url "https://github.com/ortus-boxlang/boxlang-quick-installer/archive/refs/tags/v1.42.0.tar.gz"
+  sha256 "8336016786642cc880a40cf631bb726089cb68eda06a3dff36a1485470b68b59"
+  version "1.42.0"
   license "Apache-2.0"
 
   depends_on "curl"
